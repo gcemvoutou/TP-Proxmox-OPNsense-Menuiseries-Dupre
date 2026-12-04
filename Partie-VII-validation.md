@@ -17,7 +17,7 @@ Cette partie vérifie que la plateforme respecte le cahier des charges et produi
 
 Sur srv-win01 : `tracert -d 1.1.1.1`.
 
-<p align="center"><img src="captures/082-tracert-srv-win01.png" alt="tracert-srv-win01" width="750"></p>
+<p align="center"><img src="captures/082-tracert-srv-win01.png" alt="tracert-srv-win01" width="707"></p>
 
 Sur srv-deb01, puis sur ct-intranet, en root :
 
@@ -56,37 +56,37 @@ Pour chaque test, on prédit d'abord le résultat en raisonnant sur le fonctionn
 
 Test 1 :
 
-<p align="center"><img src="captures/085-test-01.png" alt="test-01" width="750"></p>
+<p align="center"><img src="captures/085-test-01.png" alt="test-01" width="621"></p>
 
 Test 2 :
 
-<p align="center"><img src="captures/086-test-02-srv-deb01.png" alt="test-02-srv-deb01" width="750"></p>
+<p align="center"><img src="captures/086-test-02-srv-deb01.png" alt="test-02-srv-deb01" width="622"></p>
 
-<p align="center"><img src="captures/087-test-02-ct-intranet.png" alt="test-02-ct-intranet" width="750"></p>
+<p align="center"><img src="captures/087-test-02-ct-intranet.png" alt="test-02-ct-intranet" width="660"></p>
 
 Test 3 :
 
-<p align="center"><img src="captures/088-test-03.png" alt="test-03" width="750"></p>
+<p align="center"><img src="captures/088-test-03.png" alt="test-03" width="589"></p>
 
 Test 4 :
 
-<p align="center"><img src="captures/089-test-04.png" alt="test-04" width="750"></p>
+<p align="center"><img src="captures/089-test-04.png" alt="test-04" width="664"></p>
 
 Test 5 :
 
-<p align="center"><img src="captures/090-test-05.png" alt="test-05" width="750"></p>
+<p align="center"><img src="captures/090-test-05.png" alt="test-05" width="596"></p>
 
 Test 6 :
 
-<p align="center"><img src="captures/091-test-06.png" alt="test-06" width="750"></p>
+<p align="center"><img src="captures/091-test-06.png" alt="test-06" width="722"></p>
 
 Test 7 :
 
-<p align="center"><img src="captures/092-test-07.png" alt="test-07" width="750"></p>
+<p align="center"><img src="captures/092-test-07.png" alt="test-07" width="604"></p>
 
 Test 8 :
 
-<p align="center"><img src="captures/093-test-08.png" alt="test-08" width="750"></p>
+<p align="center"><img src="captures/093-test-08.png" alt="test-08" width="655"></p>
 
 Test 9 :
 
@@ -94,7 +94,7 @@ Test 9 :
 
 Test 11 :
 
-<p align="center"><img src="captures/095-test-11.png" alt="test-11" width="750"></p>
+<p align="center"><img src="captures/095-test-11.png" alt="test-11" width="689"></p>
 
 **Conclusion :** tous les résultats observés correspondent aux prédictions. Les serveurs communiquent entre eux et sortent sur Internet par l'OPNsense, mais ne peuvent pas joindre le réseau bureautique, et le réseau des serveurs n'est pas accessible depuis la salle.
 

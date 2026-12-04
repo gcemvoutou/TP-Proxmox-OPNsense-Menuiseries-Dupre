@@ -18,7 +18,7 @@ Avant de modifier le réseau, on vérifie que l'hôte est joignable et que `vmbr
 
 On ouvre `https://192.168.0.102:8006` et on se connecte en `root` (realm *Linux PAM*). Dans **Centre de données > pve100 > Système > Réseau**, `vmbr0` a l'adresse `192.168.0.102/24`, la passerelle `192.168.0.254`, et sa colonne **Ports/Esclaves** contient la carte physique `nic1`.
 
-<p align="center"><img src="captures/001-vmbr0-verification.png" alt="vmbr0-verification" width="750"></p>
+<p align="center"><img src="captures/001-vmbr0-verification.png" alt="vmbr0-verification" width="728"></p>
 
 **Conclusion :** l'hôte est accessible sur son interface web, et `vmbr0` est relié à la carte physique `nic1`.
 
@@ -30,11 +30,11 @@ On ouvre `https://192.168.0.102:8006` et on se connecte en `root` (realm *Linux 
 
 On clique sur **Créer > Linux Bridge**.
 
-<p align="center"><img src="captures/002-creer-linux-bridge.png" alt="creer-linux-bridge" width="750"></p>
+<p align="center"><img src="captures/002-creer-linux-bridge.png" alt="creer-linux-bridge" width="300"></p>
 
 On remplit le formulaire : nom `vmbr1`, champs **IPv4/CIDR**, **Passerelle** et **Ports du pont** vides, **Démarrage automatique** coché, commentaire `LAN-SERVEURS`. On clique sur **Créer**.
 
-<p align="center"><img src="captures/003-formulaire-vmbr1.png" alt="formulaire-vmbr1" width="750"></p>
+<p align="center"><img src="captures/003-formulaire-vmbr1.png" alt="formulaire-vmbr1" width="596"></p>
 
 **Conclusion :** le pont `vmbr1` est créé, mais il n'est pas encore actif.
 
@@ -46,7 +46,7 @@ Proxmox prépare les modifications réseau sans les appliquer tout de suite. Le 
 
 On clique sur **Appliquer la configuration**, puis on confirme avec **Oui**.
 
-<p align="center"><img src="captures/004-confirmation-application.png" alt="confirmation-application" width="750"></p>
+<p align="center"><img src="captures/004-confirmation-application.png" alt="confirmation-application" width="327"></p>
 
 L'interface web reste accessible, et `vmbr1` apparaît avec l'état **Actif : Oui**.
 

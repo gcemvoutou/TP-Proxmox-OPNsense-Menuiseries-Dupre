@@ -19,7 +19,7 @@ Le contrôleur VirtIO SCSI et la carte VirtIO offrent de meilleures performances
 
 On clique sur **Créer une VM** et on remplit les onglets : ID `110`, nom `srv-deb01`, ISO `debian-13.7.0-amd64-DVD-1.iso`, type **Linux**, **Qemu Agent** coché, contrôleur **VirtIO SCSI single**, disque SCSI de 10 Go sur `local-lvm`, 1 cœur, 1024 Mo de mémoire, carte **VirtIO** sur `vmbr1` avec **Pare-feu** décoché, et **Démarrer après création** décoché.
 
-<p align="center"><img src="captures/054-config-vm-110.png" alt="config-vm-110" width="750"></p>
+<p align="center"><img src="captures/054-config-vm-110.png" alt="config-vm-110" width="514"></p>
 
 **Conclusion :** la VM 110 est créée.
 
@@ -43,7 +43,7 @@ On ne demande pas d'autre support d'installation, on utilise un miroir réseau (
 
 GRUB est installé sur le disque principal (`/dev/sda`), puis l'installation se termine.
 
-<p align="center"><img src="captures/057-fin-installation.png" alt="fin-installation" width="750"></p>
+<p align="center"><img src="captures/057-fin-installation.png" alt="fin-installation" width="481"></p>
 
 Après le redémarrage, on retire l'ISO dans **Matériel > Lecteur CD/DVD > N'utiliser aucun média**. La commande `ip a` confirme que l'interface `ens18` a l'adresse `10.10.10.20/24`.
 
@@ -67,7 +67,7 @@ systemctl start qemu-guest-agent
 systemctl status apache2 --no-pager
 ```
 
-<p align="center"><img src="captures/059-installation-apache2.png" alt="installation-apache2" width="750"></p>
+<p align="center"><img src="captures/059-installation-apache2.png" alt="installation-apache2" width="659"></p>
 
 Le service Apache2 est **active (running)**. Dans **110 > Résumé**, Proxmox affiche l'adresse `10.10.10.20`.
 

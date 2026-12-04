@@ -23,7 +23,7 @@ Dans **local (pve100) > Modèles de conteneurs > Modèles**, on sélectionne **d
 
 Le modèle `debian-13-standard_13.6-1_amd64.tar.zst` est dans le stockage local. La version `amd64` correspond à l'architecture du serveur (x86 64 bits) ; la version `arm64` est réservée aux processeurs ARM.
 
-<p align="center"><img src="captures/063-modele-present.png" alt="modele-present" width="750"></p>
+<p align="center"><img src="captures/063-modele-present.png" alt="modele-present" width="413"></p>
 
 **Conclusion :** le modèle Debian 13 est disponible pour créer le conteneur.
 
@@ -44,11 +44,11 @@ On clique sur **Créer un CT** et on remplit les onglets :
 
 <p align="center"><img src="captures/064-config-ct-200.png" alt="config-ct-200" width="750"></p>
 
-<p align="center"><img src="captures/065-creation-ct-200.png" alt="creation-ct-200" width="750"></p>
+<p align="center"><img src="captures/065-creation-ct-200.png" alt="creation-ct-200" width="624"></p>
 
 Dans **200 > Options > Démarrer à l'amorçage**, on coche la case, puis on démarre le conteneur.
 
-<p align="center"><img src="captures/066-demarrer-amorcage.png" alt="demarrer-amorcage" width="750"></p>
+<p align="center"><img src="captures/066-demarrer-amorcage.png" alt="demarrer-amorcage" width="390"></p>
 
 **Conclusion :** le conteneur ct-intranet est créé, non privilégié, avec l'adresse `10.10.10.30/24` et le démarrage automatique activé.
 
@@ -60,7 +60,7 @@ Le modèle Debian a été préparé à une date donnée : ses paquets peuvent co
 
 On ouvre la **Console** du conteneur 200 et on se connecte en root.
 
-<p align="center"><img src="captures/067-console-ct-intranet.png" alt="console-ct-intranet" width="750"></p>
+<p align="center"><img src="captures/067-console-ct-intranet.png" alt="console-ct-intranet" width="713"></p>
 
 ```bash
 apt update && apt upgrade -y
@@ -68,7 +68,7 @@ apt install -y nginx
 systemctl status nginx --no-pager
 ```
 
-<p align="center"><img src="captures/068-installation-nginx.png" alt="installation-nginx" width="750"></p>
+<p align="center"><img src="captures/068-installation-nginx.png" alt="installation-nginx" width="425"></p>
 
 Le service nginx est **active (running)** et **enabled** : il redémarre avec le conteneur.
 

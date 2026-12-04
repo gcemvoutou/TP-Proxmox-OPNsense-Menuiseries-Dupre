@@ -18,23 +18,23 @@ Ces commandes affichent la configuration réelle de l'hôte et des machines. Ell
 
 `cat /etc/network/interfaces` : `vmbr0` est relié à `nic1` en `192.168.0.102/24`, et `vmbr1` n'a ni adresse ni port physique (commentaire `LAN-SERVEURS`). Le pont `vmbr2` appartient à un autre TP (réseau privé FOG) et n'est pas utilisé ici.
 
-<p align="center"><img src="captures/116-interfaces.png" alt="interfaces" width="750"></p>
+<p align="center"><img src="captures/116-interfaces.png" alt="interfaces" width="379"></p>
 
 `ip -br a` : `vmbr1` est actif sans adresse IPv4, et les interfaces des VM 108, 109, 110 et du conteneur 200 sont présentes.
 
-<p align="center"><img src="captures/117-ip-br-a.png" alt="ip-br-a" width="750"></p>
+<p align="center"><img src="captures/117-ip-br-a.png" alt="ip-br-a" width="708"></p>
 
 `qm list` : les VM 108, 109 et 110 sont en marche.
 
-<p align="center"><img src="captures/118-qm-list.png" alt="qm-list" width="750"></p>
+<p align="center"><img src="captures/118-qm-list.png" alt="qm-list" width="602"></p>
 
 `pct list` : le conteneur 200 est en marche.
 
-<p align="center"><img src="captures/119-pct-list.png" alt="pct-list" width="750"></p>
+<p align="center"><img src="captures/119-pct-list.png" alt="pct-list" width="411"></p>
 
 `qm config 108` : deux cartes VirtIO (`vmbr0` et `vmbr1`), lecteur CD vide, `onboot: 1`, `startup: order=1,up=60` et snapshot `etat-initial`.
 
-<p align="center"><img src="captures/120-qm-config-108.png" alt="qm-config-108" width="750"></p>
+<p align="center"><img src="captures/120-qm-config-108.png" alt="qm-config-108" width="425"></p>
 
 `pct config 200` : `unprivileged: 1`, `onboot: 1`, adresse `10.10.10.30/24`, passerelle et DNS `10.10.10.1`.
 
@@ -49,13 +49,13 @@ qm config 110 | grep startup   # order=2
 pct config 200 | grep startup  # order=3
 ```
 
-<p align="center"><img src="captures/122-startup-108.png" alt="startup-108" width="750"></p>
+<p align="center"><img src="captures/122-startup-108.png" alt="startup-108" width="383"></p>
 
-<p align="center"><img src="captures/123-startup-109.png" alt="startup-109" width="750"></p>
+<p align="center"><img src="captures/123-startup-109.png" alt="startup-109" width="384"></p>
 
-<p align="center"><img src="captures/124-startup-110.png" alt="startup-110" width="750"></p>
+<p align="center"><img src="captures/124-startup-110.png" alt="startup-110" width="381"></p>
 
-<p align="center"><img src="captures/125-startup-200.png" alt="startup-200" width="750"></p>
+<p align="center"><img src="captures/125-startup-200.png" alt="startup-200" width="400"></p>
 
 **Conclusion :** les relevés confirment l'adressage, l'isolement de `vmbr1`, le conteneur non privilégié et l'ordre de démarrage.
 

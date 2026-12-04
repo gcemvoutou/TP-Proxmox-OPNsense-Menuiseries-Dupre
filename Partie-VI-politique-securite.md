@@ -21,15 +21,15 @@ Le champ **Destination** de cette version d'OPNsense n'accepte pas la saisie dir
 
 Sur srv-win01, dans l'interface web de l'OPNsense, on va dans **Firewall > Aliases** et on clique sur **+** : nom `Reseau_bureautique`, type **Network(s)**, contenu `192.168.0.0/24`, description « Réseau des postes des salariés ». On clique sur **Save**, puis sur **Apply**.
 
-<p align="center"><img src="captures/073-alias-reseau-bureautique.png" alt="alias-reseau-bureautique" width="750"></p>
+<p align="center"><img src="captures/073-alias-reseau-bureautique.png" alt="alias-reseau-bureautique" width="669"></p>
 
 Sans **Apply**, l'alias est enregistré mais reste vide dans le pare-feu. **Firewall > Diagnostics > Aliases** permet de vérifier qu'il contient bien `192.168.0.0/24`.
 
-<p align="center"><img src="captures/074-alias-charge.png" alt="alias-charge" width="750"></p>
+<p align="center"><img src="captures/074-alias-charge.png" alt="alias-charge" width="562"></p>
 
 Dans **Firewall > Rules > LAN**, on clique sur le bouton **+** (en bas à droite de la liste) et on remplit le formulaire : description `Blocage serveurs vers réseau bureautique`, interface **LAN**, **Quick** coché, action **Block**, direction **In**, version **IPv4**, protocole **any**.
 
-<p align="center"><img src="captures/075-regle-blocage-filtre.png" alt="regle-blocage-filtre" width="750"></p>
+<p align="center"><img src="captures/075-regle-blocage-filtre.png" alt="regle-blocage-filtre" width="662"></p>
 
 **Conclusion :** la règle de blocage est renseignée, avec l'alias comme destination.
 
@@ -67,11 +67,11 @@ On vérifie que la règle a l'effet attendu : les serveurs ne joignent plus le r
 
 Sur srv-deb01, `ping -c 4 192.168.0.254` affiche **100 % packet loss**.
 
-<p align="center"><img src="captures/079-ping-bureautique-bloque.png" alt="ping-bureautique-bloque" width="750"></p>
+<p align="center"><img src="captures/079-ping-bureautique-bloque.png" alt="ping-bureautique-bloque" width="636"></p>
 
 `ping -c 4 1.1.1.1` répond : l'accès à Internet est conservé.
 
-<p align="center"><img src="captures/080-ping-internet-ok.png" alt="ping-internet-ok" width="750"></p>
+<p align="center"><img src="captures/080-ping-internet-ok.png" alt="ping-internet-ok" width="612"></p>
 
 Sur srv-win01, **Firewall > Log Files > Live View** (filtre `10.10.10.20`) montre les paquets ICMP de srv-deb01 vers `192.168.0.254`, bloqués sur l'interface LAN par la règle **Blocage serveurs vers réseau bureautique**.
 
