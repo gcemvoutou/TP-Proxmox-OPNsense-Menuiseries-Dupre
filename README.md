@@ -49,6 +49,12 @@ Le plan d'adressage a été adapté à la plage attribuée (`192.168.0.100` à `
 | Serveur Debian | 110 | srv-deb01 | vmbr1 | 10.10.10.20/24 | 10.10.10.1 |
 | Conteneur intranet | 200 | ct-intranet | vmbr1 | 10.10.10.30/24 | 10.10.10.1 |
 
+### Schéma réseau
+
+Le réseau bureautique est relié au pont `vmbr0` de l'hôte pve100. Le pare-feu fw-opnsense a son WAN sur `vmbr0` et son LAN sur `vmbr1`, le réseau isolé des serveurs : c'est le seul point de passage entre les deux réseaux.
+
+<p align="center"><img src="captures/schema-reseau.png" alt="schema-reseau" width="750"></p>
+
 ## Sommaire
 
 | Partie | Contenu |
